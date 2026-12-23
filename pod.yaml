@@ -1,12 +1,12 @@
-apiVersion:v1
-kind:Pod
+apiVersion: v1
+kind: Pod
 metadata:
-  name:mypod
-  lables: 
-    app:ci
+  name: mypod
+  labels:
+    app: ci
 spec:
   containers:
-    -name:nginx-container
-     image:nginx
+    -name: nginx-container
+     image: nginx
      ports:
-       -containerPort:80
+       -containerPort: 80
