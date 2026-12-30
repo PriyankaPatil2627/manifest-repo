@@ -3,10 +3,10 @@ kind: ReplicationController
 metadata:
   name: my-rc
 spec:
-replicas: 4
-selector:
+  replicas: 4
+  selector:
     app: rc
-template:
+  template:
     metadata:
       name: rc-template
       labels:
