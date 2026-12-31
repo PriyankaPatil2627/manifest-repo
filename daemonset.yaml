@@ -3,6 +3,9 @@ kind: DaemonSet
 metadata:
   name: my-daemonset
 spec:
+  selector:
+    matchLabels:
+      app: daemon
   template:
     metadata:
       labels:
